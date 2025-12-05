@@ -1,0 +1,25 @@
+button{
+    background-color: aqua;
+    border: 2px solid black;
+    box-sizing:border border-box;
+    margin: 100px;
+} 
+
+.box{
+    margin: 400px 500px 500px 500px;
+
+}
+
+h1{
+    text-align: center;
+
+}
+
+#man{
+    
+    text-align: center;
+}
+span{
+    background-color:greenyellow;
+}
+

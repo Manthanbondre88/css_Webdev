@@ -1,0 +1,14 @@
+p:first-child{
+    background-color:yellow;
+    color:black;
+}
+
+p:last-child{
+    background-color:darkorange;
+    color:black;
+}
+
+p:nth-child(2){
+    background-color:red ;
+    color:gold;
+}

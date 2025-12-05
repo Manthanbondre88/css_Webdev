@@ -1,0 +1,18 @@
+div > p{
+    background-color:black;
+    box-shadow:2px 3px 3px 0px black ;
+    text-shadow:20px 3px 45px 2px red;
+
+}
+
+.man{
+    text-shadow: 2px px 4px red;
+    outline: 2px solid blue;
+    outline-offset:40px;
+    outline-width: 4px;
+    margin:300px 50px 300px 50px;
+    box-shadow:2px 2px 5px 2px black,5px 5px 5px 2px rgb(227, 38, 38);
+    text-align: center;
+    display:inline-block;
+
+}

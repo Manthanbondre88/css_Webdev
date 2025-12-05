@@ -1,0 +1,64 @@
+nav ul li
+{    padding:40px;
+     margin-top:60px;
+    /* justify-items:center; */
+  /* list-style:devanagari; */
+  /* list-style:inside url("hanuman.jpg");  */
+  /* can also be given as this */
+  /* border:2px solid blue; */
+  /* background-color: burlywood; */
+  /* list-style-position: inside; */
+  /* list-style-image:url("hanuman.jpg");  */
+  /* To add the image instead of the numbers and bullets */
+  /* list-style-type:"💀"; */
+
+}
+
+ul{
+   
+    display:flex;
+    list-style: none;
+
+    
+}
+
+nav{
+    justify-items: right;
+    font-family:'popins',sans-serif;
+    font-size: 15px;
+}
+
+
+
+h2{
+    text-align: center;
+    text-shadow: 10px 20x 2px 4px black;
+    position: fixed;
+    background-color:rgb(215, 226, 7);
+    width:100vw;
+    height:5vh;
+    font-family: sans-serif;
+    padding:0;
+    margin: 0;
+
+}
+
+body{
+    background-color:#fff00060;
+     min-height:8000vh ;
+     
+    
+}
+
+nav2 
+{
+    display:flex;
+}
+
+a
+{
+  a:hover
+  {
+    color:red;
+  }  
+}

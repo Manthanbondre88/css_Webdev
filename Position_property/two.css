@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box{
+    border:2px solid black;
+    height:500px;
+    width:30vw;
+    margin:30px;
+    padding:20px;
+}
+
+.box1{
+    background-color: aqua;
+    /* width:11vw;
+    height:50vh; */
+    position:sticky; 
+    /* position becomes fixed */
+    
+}
+
+.box2{
+    background-color: aquamarine;
+    /* position: relative;
+    top:266px;
+    left:8px; */
+    
+}
+
+.box3{
+    background-color:black;
+    /* position: relative; */
+    /* z-index: 8; */
+    
+}
+
+.box4{
+    background-color: bisque;
+    
+}
+
+.parent{
+     /* padding: 500px; */
+    /* margin:39px;  */
+    border:2px solid black;
+    position:absolute;
+    /* height: 1400px; */
+}

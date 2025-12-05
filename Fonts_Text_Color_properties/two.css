@@ -1,0 +1,19 @@
+div{
+    font-style:normal;
+    font-weight:400px;
+    text-decoration:underline blue;
+    line-height:100px;
+    text-transform:uppercase;
+    text-decoration-style:wavy;
+    text-decoration-thickness:10px;
+    text-indent:0px;
+    text-overflow:ellipsis;
+    /* word-break: 2; */
+    
+}
+
+/* Colors in css is used  as-*/
+/* 1.Hex color */
+/* 2.rgb color */
+/* 3.color keyword */
+/* 4.hsl color */

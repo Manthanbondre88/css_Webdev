@@ -1,0 +1,22 @@
+.box1{
+    background-color:#fff00060;
+    width:50vw;
+    height:40vh;
+    position:fixed;
+    text-align: center;
+    /* sticky se stick ho jata h neeche se scroll nhi hota aur kuch */
+    /* fixed se fixed hota h lekin scroll hota h */
+
+}
+
+.box2{
+    background-color: blue;
+    width:150vw;
+    height:500vh;
+    
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}

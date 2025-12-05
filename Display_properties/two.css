@@ -1,0 +1,36 @@
+div{
+    border:2px black;
+    background-color:blueviolet;
+    padding:10px;
+    margin:5px;
+    text-align:center;
+}
+
+/* .box1,.box2,.box3{
+    display:inline-block;
+    width: 100px;
+    height:100px;
+} */
+
+/* body{
+    display: flex;
+    /* gap: 50px; */
+    /* align-items: center; */
+    /* justify-content:center;
+    height:100vh;
+    margin: 0px;
+} */
+
+body{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:50px;
+    height:2vh;
+    margin: 0;
+    place-items:center; 
+}
+/* place-items does two works of align-items and justify-items/* 
+
+
+
+

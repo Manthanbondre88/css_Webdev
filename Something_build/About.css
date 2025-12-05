@@ -1,0 +1,60 @@
+.Story
+{
+    background-color: rgba(190, 72, 36, 0.822);
+    border:2px solid red;
+    padding:40px;
+    height:120vh;
+    font-family:'monsterrat';
+    font-size:24px;
+    text-align: left;
+    line-height: 50px;
+    color:gold;
+    font-weight:lighter;
+
+
+}
+
+.wlcm
+{
+    color:black;
+    font-size:28px;
+    font-weight:bolder;
+    text-align: center;
+}
+
+.st
+{
+    font-size: 24px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    text-align:center;
+    text-decoration:underline;
+
+}
+
+body
+{
+    min-height:250vh;
+}
+
+.img img
+{
+    position:absolute;
+    top:1500px;
+    left:150px;
+    width:80vw;
+    height:80vh;
+    border:20px solid black;
+}
+
+.first 
+{
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    font-family:'monsterrat';
+    position: absolute;
+    top:1400px;
+    left:850px;
+    text-decoration: underline;
+}

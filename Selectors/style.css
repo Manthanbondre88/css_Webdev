@@ -1,0 +1,88 @@
+/* Element seector */
+        div{
+            background-color: pink;
+            color:black;
+            
+        }
+/* #--------------------------------+--------------------------------#         */
+
+        /* Id Selector */
+        .red{
+          background-color: rgb(224, 157, 12);
+          color:forestgreen;
+          text-align: center;
+        }
+/* #--------------------------------+--------------------------------#         */
+
+        /* Class selector */
+        #black{
+            background-color: rgb(218, 14, 116);
+            color:rgb(248, 245, 245);
+            text-align:center;
+        }
+/* #--------------------------------+--------------------------------# */
+
+        /* Child selector */
+        /* div > p{
+            background-color: blue;
+            color:white
+        } */
+/* #--------------------------------+--------------------------------# */
+        /* Descendent selector */
+        div p{
+            background-color: black;
+            color:beige;
+            text-align:center;
+        }
+/* #--------------------------------+--------------------------------# */
+
+        /* Universal selector */
+        *{
+            padding: 10px;
+            margin:10px;
+    
+        }
+/* #--------------------------------+--------------------------------#         */
+        /* Pseudo selector for links */
+
+        a:visited
+        {
+            color:darkred;
+        }
+
+        a:hover
+        {
+             color:brown;
+        }
+
+        a:link
+        {   
+            background-color:hotpink;
+        }
+/* #--------------------------------+--------------------------------# */
+
+        /* a:active
+        {
+            background-color: lawngreen;
+        } */
+
+/* #--------------------------------+--------------------------------# */
+        /* p:first-child
+        {
+            background-color: darkorchid;
+        } */
+/* #--------------------------------+--------------------------------#          */
+        
+         #l{
+        background-color: rgb(238, 14, 144);
+          color:black;
+          text-align: center;
+          font: optional;
+          font-weight: 700;
+          font-size: x-large;
+        }
+/* #--------------------------------+--------------------------------#         */
+        *{
+            padding: 5px;
+            margin: 5px;
+        }

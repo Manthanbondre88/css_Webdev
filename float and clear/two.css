@@ -1,0 +1,11 @@
+.img
+{
+    display:flow-root;
+    border:2px solid black;
+}
+
+.img p
+{
+  float:left;
+  margin-right: 15px;
+}

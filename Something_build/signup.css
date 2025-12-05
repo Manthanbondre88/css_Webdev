@@ -1,0 +1,120 @@
+.rect
+{
+    background-color:beige;
+    width:500px;
+    height:500px;
+    position: absolute;
+    top:200px;
+    left:700px;
+}
+
+.f
+{
+    font-family:'monsterrat';
+    font-size:18px;
+    font-weight: bolder;
+    padding-left: 25px;
+
+}
+
+
+
+.t 
+{
+    font-family:'DM serif Text',serif;
+    position:absolute;
+    left:60px;
+    top:20px;
+    color:rgb(15, 65, 192);
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing:4px;
+
+}
+
+input
+{
+    color:red;
+    font-family:'Times New Roman', Times, serif;
+    font-size:18px;
+    padding:5px;
+    border:1px solid black;
+    display: flex;
+    column-gap: 70px;
+    row-gap:70px;
+     position:relative;
+     top:60px;
+     left:40px;
+     
+    
+}
+
+.line
+{
+    width:26vw;
+    height:2px;
+    background-color:black;
+    position: absolute;
+    left:3px;
+    top:350px;
+}
+
+  #ss
+{
+    position: absolute;
+    top:380px;
+    left:80px;
+    width:8vw;
+    height:30px;
+    background-color:rgb(15, 65, 192); 
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    font-weight: bolder;
+    color:white;
+}
+
+#back
+{
+    position:absolute;
+    top:20px;
+    left:450px;
+    background-color: goldenrod;
+    font-size:18px;
+    font-family:'Times New Roman', Times, serif;
+    border:0px;
+}
+
+.line1
+{
+    width:26vw;
+    height:2px;
+    background-color:black;
+    position: absolute;
+    left:100px;
+    top:250px;
+    transform: rotate(90deg);
+}
+
+body
+{
+    background-color:burlywood;
+}
+
+.Wlcm
+{
+    font-size: 22px;
+    position: absolute;
+    top:350px;
+    left:1080px;
+    font-weight:normal;
+    text-align: center;
+    justify-content: center;
+    font-family: 'rouge script';
+     
+}
+
+body
+{
+    transform: scale(1.1);
+    overflow: hidden;
+}
