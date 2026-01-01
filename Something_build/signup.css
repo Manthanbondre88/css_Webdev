@@ -6,6 +6,8 @@
     position: absolute;
     top:200px;
     left:700px;
+    opacity:70%;
+    animation:opacity 0.3s ;
 }
 
 .f
@@ -71,6 +73,7 @@ input
     font-size: 22px;
     font-weight: bolder;
     color:white;
+    box-shadow: 0px 5px 5px 0px black;
 }
 
 #back
@@ -117,4 +120,6 @@ body
 {
     transform: scale(1.1);
     overflow: hidden;
+    
 }
+

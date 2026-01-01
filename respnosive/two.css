@@ -1,0 +1,20 @@
+body
+{
+    margin:0px;
+    height:100vh; 
+    background-color:burlywood;
+
+}
+
+@media (max-height:896px) and (max-width:414px)
+{
+    body
+    {
+        background-color: maroon;
+    }
+}
+
+body:hover
+{
+    background-color: aqua;
+}

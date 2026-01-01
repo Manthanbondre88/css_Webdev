@@ -1,0 +1,40 @@
+.loader
+{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    border-top:4px solid black; 
+    animation:spin 0.8s infinite;
+    position: absolute;
+    top:50vh;
+    left:48vw;
+    
+}
+
+@keyframes spin
+{
+    from
+    {
+        transform:rotate(0deg);
+
+    }
+    to
+    {
+        transform:rotate(360deg)
+    }
+}
+
+.text
+{
+    font-family:'poppins';
+    font-size:18px;
+    font-weight: bold;
+    position:absolute;
+    top:58vh;
+    left:47vw;
+}
+
+*
+{
+    background-color:aquamarine;
+}

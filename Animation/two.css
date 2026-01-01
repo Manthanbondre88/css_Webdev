@@ -1,0 +1,35 @@
+@keyframes Animation
+    {
+        from{
+            transform:rotate(90deg);
+
+        }
+
+        to
+        {
+            transform:rotate(180deg);
+            background-color: greenyellow;
+        }
+        
+    }
+
+.box
+{
+    width:5vw;
+    height:10vh;
+    border:1px solid black;
+    background-color: yellow;
+    position: absolute;
+    top:50px;
+    left:100px;
+    text-align:center;
+    place-content: center;
+    
+    
+
+      
+       animation:Animation 2s ease;
+       animation-iteration-count: infinite;
+    
+    /* background-color: red; */
+}

@@ -93,7 +93,7 @@ input
     position:absolute;
     top:50px;
     left:60px;
-    color:black;
+    
 }
 
 body
@@ -113,6 +113,51 @@ body
     font-family:'Times New Roman', Times, serif;
     border:0px;
     
+}
+
+#Signup
+{
+    position: absolute;
+    top:640px;
+    left:810px;
+
+}
+
+#signup
+{
+    border-radius: 90px;
+    border:0px;
+    background-color:white ;
+    font-family: 'monsterrat';
+    font-size:18px;
+
+}
+
+#signup:hover
+{
+   background-color:lawngreen;
+   color:black;
+}
+
+#login
+{
+    background-color:rgba(235, 235, 61, 0.76);
+    color:black;
+    font-family:'monsterrat';
+    font-size: 18px;
+    position: absolute;
+    top:620px;
+    left:900px;
+    border-radius: 90px;
+    border: 0px;
+
+}
+
+#login:hover
+{  transform:scale(1.1);
+    font-weight:bolder;
+    color:red;
+   transition:color 0.3s ease;
 }
 
 

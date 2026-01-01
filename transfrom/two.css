@@ -27,9 +27,11 @@
 
 .box:hover
 {
-   /* transform: scale(1.0); */
-  transform:translate(500px,500px);
-  background-color:rgb(71, 71, 94);
- 
+   /* transform: scale(4.0); */
+  /* transform:translate(500px,500px); */
+  background-color:black;
+  /* transition:transform 2.8s ease; */
+  transition:background-color 5.0s linear;
+
 }
 

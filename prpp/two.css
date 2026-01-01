@@ -1,0 +1,31 @@
+.box
+{
+    width:5vw;
+    height:5vh;
+    background-color: bisque;
+    border-radius: 20px;
+    position: relative;
+    top:60px;
+
+}
+
+@keyframes move
+{
+    from
+    {
+        transform:translateX(0px);
+    }
+    to
+    {
+        transform: translateX(200px);
+    }
+}
+
+.box:hover
+{
+  /* transform:translateY(-10px) scale(1.2);
+  transition: transform 0.5s ease; */
+  animation: move 2.9s ease infinite alternate;
+  
+
+}
